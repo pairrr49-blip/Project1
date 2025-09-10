@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Newton-Raphson Calculator</title>
+
+    <!-- เชื่อมโยง CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Math.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjs@12.4.1/lib/browser/math.js"></script>
+</head>
+<body>
+
+    <h2>หาค่ารากด้วย Newton-Raphson</h2>
+
+    <label>ฟังก์ชัน f(x):</label>
+    <input type="text" id="functionInput" placeholder="เช่น x^3 - x - 2">
+
+    <label>ค่าเริ่มต้น x₀:</label>
+    <input type="number" id="x0" placeholder="เช่น 1.5" step="any">
+
+    <label>ค่าคลาดเคลื่อนที่ยอมรับได้ (ε):</label>
+    <input type="number" id="tolerance" placeholder="เช่น 0.0001" step="any">
+
+    <button onclick="newtonRaphson()">คำนวณ</button>
+
+    <div id="result"></div>
+
+    <!-- เชื่อมโยง JavaScript -->
+    <script src="newton.js"></script>
+</body>
+</html>
